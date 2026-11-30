@@ -374,7 +374,7 @@ global.getMagicShearsOutput = (level, target, player, plushieModifiers, stages) 
   const targetId =
     target.type === "meadow:wooly_cow" ? ["minecraft", "cow"] :
 	target.type === "dragnlivestock:farm_goat" ? ["dragnlivestock", "o_goat"] :
-	target.type.contains("dragnlivestock") && target.type.contains("moobloom") ? ["dragnlivestock", "o_cow"] :
+	target.type.includes("dragnlivestock") && target.type.includes("moobloom") ? ["dragnlivestock", "o_cow"] :
       target.type.split(":");
   const droppedLoot = Utils.rollChestLoot(
     `${targetId[0]}:entities/${targetId[1]}`
