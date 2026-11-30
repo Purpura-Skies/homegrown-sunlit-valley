@@ -38,6 +38,9 @@ ServerEvents.tags("entity_type", (e) => {
     "horse_colors:horse_felinoid",
     "horse_colors:donkey",
     "horse_colors:mule",
+    "dragnlivestock:o_horse",
+    "dragnlivestock:o_donkey",
+    "dragnlivestock:o_mule",
     "dragnlivestock:unicorn",
     "minecraft:polar_bear",
     "hamsters:hamster",
@@ -101,6 +104,9 @@ ServerEvents.tags("entity_type", (e) => {
     "horse_colors:horse_felinoid",
     "horse_colors:donkey",
     "horse_colors:mule",
+    "dragnlivestock:o_horse",
+    "dragnlivestock:o_donkey",
+    "dragnlivestock:o_mule"
   ].forEach((animal) => {
     e.add("homegrown:gendered_animal", animal);
   });

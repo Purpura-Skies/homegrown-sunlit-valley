@@ -1,0 +1,17 @@
+{
+  "name": "Wolf",
+  "category": "patchouli:pets",
+  "icon": "minecraft:bone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Possible Gifts:$()$(br)Long Fox Ears hat, Wolf-Fossil$(br)$(l)Taming item:$()$(br)Raw meats$(br2)$(l)Notes$()$(br)Can be found in forests and taigas."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "dragnpets:o_wolf",
+      "scale": 0.7,
+      "text": "It’s a wonder why anyone would ever want a pet wolf…"
+    }
+  ]
+}
