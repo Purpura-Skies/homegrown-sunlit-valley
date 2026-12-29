@@ -1,0 +1,10 @@
+{
+  "item.brewery.rope": "Прочная верёвка",
+  "block.brewery.netherite_brewingstation": "Усиленная пивоваренная станция",
+  "advancement.brewery.place_netherite_brewingstation.desc": "Создать и место Укреплённый Пивоварня",
+  "entity.brewery.hanging_rope": "Подвесная гибкая верёвка",
+  "entity.brewery.rope_collision": "Гибкая верёвка",
+  "entity.brewery.rope_knot": "Узел гибкой верёвки",
+  "advancement.brewery.place_netherite_brewingstation": "Усиленная пивоварня",
+  "tooltip.brewery.beer_quality": "Уровень эффекта: %s"
+}

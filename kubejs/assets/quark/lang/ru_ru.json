@@ -1,0 +1,12 @@
+{
+  "item.quark.crab_bucket": "Ведро с крабом-скрипачом",
+  "item.quark.crab_leg": "Сырая клешня краба-скрипача",
+  "item.quark.cooked_crab_leg": "Приготовленная клешня краба-скрипача",
+  "item.quark.crab_shell": "Панцирь краба-скрипача",
+  "item.quark.crab_spawn_egg": "Яйцо призыва: краб-скрипач",
+  "item.quark.foxhound_spawn_egg": "Ящик с лисопсом",
+  "advancements.quark.crab_in_a_bucket.description": "Поймайте краба-скрипача в ведро.",
+  "quark.jei.hint.crab_info": "Скрипичные крабы обитают на пляжах. Их можно разводить с помощью пшеницы, курятины или любой рыбы.",
+  "entity.quark.crab": "Скрипичный краб",
+  "tag.item.quark.crab_tempt_items": "Еда для скрипичных крабов"
+}

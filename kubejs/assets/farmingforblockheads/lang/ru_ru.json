@@ -1,0 +1,10 @@
+{
+  "block.farmingforblockheads.fertilized_farmland_rich": "УДАЛЕНО: больше не работает. Сломайте блок, чтобы получить новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_healthy": "УДАЛЕНО: больше не работает. Сломайте блок, чтобы получить новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_stable": "УДАЛЕНО: больше не работает.",
+  "block.farmingforblockheads.fertilized_farmland_rich_stable": "УДАЛЕНО: больше не работает. Сломайте блок, чтобы получить новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_healthy_stable": "УДАЛЕНО: больше не работает. Сломайте блок, чтобы получить новое удобрение!",
+  "item.farmingforblockheads.red_fertilizer": "УДАЛЕНО: используйте для создания нового удобрения.",
+  "item.farmingforblockheads.green_fertilizer": "УДАЛЕНО: используйте для создания нового удобрения.",
+  "item.farmingforblockheads.yellow_fertilizer": "УДАЛЕНО: больше не требуется и не работает."
+}

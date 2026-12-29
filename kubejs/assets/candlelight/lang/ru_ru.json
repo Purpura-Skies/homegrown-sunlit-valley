@@ -1,0 +1,20 @@
+{
+  "block.candlelight.chocolate_box": "Романтическая коробка конфет",
+  "block.candlelight.cooking_pot": "Мастерский котёл для готовки",
+  "block.candlelight.acacia_drawer": "Деревенский ящик из акации",
+  "block.candlelight.bamboo_drawer": "Деревенский ящик из бамбука",
+  "block.candlelight.birch_drawer": "Деревенский ящик из берёзы",
+  "block.candlelight.cherry_drawer": "Деревенский ящик из вишни",
+  "block.candlelight.crimson_drawer": "Деревенский ящик из багрянца",
+  "block.candlelight.dark_oak_drawer": "Деревенский ящик из тёмного дуба",
+  "block.candlelight.drawer": "Деревенский ящик",
+  "block.candlelight.jungle_drawer": "Деревенский ящик из тропического дерева",
+  "block.candlelight.mangrove_drawer": "Деревенский ящик из мангра",
+  "block.candlelight.oak_drawer": "Деревенский ящик из дуба",
+  "block.candlelight.spruce_drawer": "Деревенский ящик из ели",
+  "block.candlelight.warped_drawer": "Деревенский ящик из искажённой древесины",
+  "entity.minecraft.villager.candlelight.cook": "Мастер-земледелец",
+  "advancement.candlelight.cooking_pot": "Мастер семян",
+  "advancement.candlelight.cooking_pot.desc": "Создайте и разместите мастерскую кастрюлю.",
+  "tooltip.candlelight.cook_armor.": "Кулинарная удача:"
+}

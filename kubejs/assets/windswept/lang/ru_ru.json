@@ -1,0 +1,18 @@
+{
+  "block.windswept.gingerbread_block": "Полированный блок из имбирного пряника",
+  "block.windswept.gingerbread_brick_slab": "Плита из полированного имбирного кирпича",
+  "block.windswept.gingerbread_brick_stairs": "Ступени из полированного имбирного кирпича",
+  "block.windswept.gingerbread_brick_wall": "Стена из полированного имбирного кирпича",
+  "block.windswept.gingerbread_bricks": "Полированные имбирные кирпичи",
+  "block.windswept.gingerbread_cookie_block": "Полированный блок имбирного печенья",
+  "block.windswept.gingerbread_door": "Дверь из полированного имбирного пряника",
+  "block.windswept.gingerbread_trapdoor": "Люк из полированного имбирного пряника",
+  "item.windswept.lavender_tea": "Чай с мёдом и лавандой",
+  "item.windswept.wooden_bucket": "Панама",
+  "item.windswept.wooden_chocolate_bucket": "Деревянная шляпа в форме ведёрка с шоколадом",
+  "item.windswept.wooden_honey_bucket": "Деревянная шляпа в форме ведёрка с мёдом",
+  "item.windswept.wooden_milk_bucket": "Деревянная шляпа в форме ведёрка с молоком",
+  "item.windswept.wooden_powder_snow_bucket": "Деревянная шляпа в форме ведёрка с рыхлым снегом",
+  "item.windswept.wooden_water_bucket": "Деревянная шляпа в форме ведёрка с водой",
+  "windswept.jei.info.wooden_bucket": "Ведро из шляп легко изготовить, но за это приходится платить прочностью. Каждый раз, когда из ведра выливают жидкость, его прочность уменьшается."
+}

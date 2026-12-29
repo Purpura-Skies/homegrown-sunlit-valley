@@ -1,0 +1,7 @@
+{
+  "item.numismatics_utils.bank_meter": "Счётчик банковского баланса",
+  "item.numismatics_utils.portable_bank_terminal": "Портативный банковский терминал",
+  "itemGroup.numismatics_utils": "Нумизматические инструменты",
+  "info.numismatics_utils.balance": "Баланс: §f●§6 %s",
+  "gui.numismatics_utils.bank_meter": "● §6%s"
+}

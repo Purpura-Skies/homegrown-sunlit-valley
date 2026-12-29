@@ -1,0 +1,18 @@
+{
+  "item.dragnpets.o_wolf_spawn_egg": "Яйцо призыва: волк",
+  "item.dragnpets.o_ocelot_spawn_egg": "Яйцо призыва: оцелот",
+  "item.dragnpets.o_fox_spawn_egg": "Яйцо призыва: лиса",
+  "item.dragnpets.o_axolotl_spawn_egg": "Яйцо призыва: аксолотль",
+  "item.dragnpets.o_tropical_fish_spawn_egg": "Яйцо призыва: тропическая рыба",
+  "item.dragnpets.o_cat_spawn_egg": "Яйцо призыва: кот",
+  "item.dragnpets.o_dog_spawn_egg": "Яйцо призыва: собака",
+  "item.dragnpets.o_axolotl_bucket": "Ведро с аксолотлем",
+  "item.dragnpets.o_tropical_fish_bucket": "Тропическая рыба ведро",
+  "entity.dragnpets.o_wolf": "Волк",
+  "entity.dragnpets.o_ocelot": "Оцелот",
+  "entity.dragnpets.o_fox": "Лиса",
+  "entity.dragnpets.o_axolotl": "Аксолотль",
+  "entity.dragnpets.o_cat": "Кот",
+  "entity.dragnpets.o_dog": "Собака",
+  "entity.dragnpets.o_tropical_fish": "Тропическая рыба"
+}

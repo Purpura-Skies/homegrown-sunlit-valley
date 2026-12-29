@@ -1,0 +1,17 @@
+{
+  "block.vintagedelight.pepper_jam_jar": "Банка перечной заготовки",
+  "item.vintagedelight.pepper_jam_mason_jar": "Банка перечной заготовки",
+  "item.vintagedelight.pepper_jam_bottle": "Бутылка перечной заготовки",
+  "item.vintagedelight.gearo_berry_mason_jar": "Банка варенья из ягод Гиро",
+  "item.vintagedelight.gearo_berry_jam_bottle": "Бутылка варенья из ягод Гиро",
+  "item.vintagedelight.sweet_berry_mason_jar": "Банка варенья из сладких ягод",
+  "item.vintagedelight.sweet_berry_jam_bottle": "Бутылка варенья из сладких ягод",
+  "item.vintagedelight.glow_berry_mason_jar": "Банка варенья из светящихся ягод",
+  "item.vintagedelight.glow_berry_jam_bottle": "Бутылка варенья из светящихся ягод",
+  "item.vintagedelight.deluxe_burger": "Бургер «Эмма»",
+  "block.vintagedelight.peanut_crop": "УДАЛЕНО! Купите семена арахиса на рынке!",
+  "effect.vintagedelight.dehydrated.description": "Осушает поблизости вода периодически",
+  "vintagedelight.advancement.get_jam_item": "Консервация",
+  "vintagedelight.advancement.get_jam_item.desc": "Сделать некоторые консервы",
+  "vintagedelight.advancement.get_vinegar_item.desc": "Превратите ферментированные заготовки в уксус."
+}

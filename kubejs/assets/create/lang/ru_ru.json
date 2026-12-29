@@ -1,0 +1,9 @@
+{
+  "block.create.netherite_backtank": "Жаростойкий воздушный баллон",
+  "item.create.netherite_backtank": "Жаростойкий воздушный баллон",
+  "item.create.netherite_backtank_placeable": "Размещаемый жаростойкий воздушный баллон",
+  "item.create.netherite_diving_boots": "Жаростойкие водолазные ботинки",
+  "item.create.netherite_diving_helmet": "Жаростойкий водолазный шлем",
+  "item.create.netherite_diving_helmet.tooltip.summary": "Вместе с _жаропрочным воздушным баком_ этот шлем защищает от _сильной жары_. Для полной защиты ноги и ступни также должны быть покрыты _жаропрочной бронёй_.",
+  "advancement.create.diving_suit_lava.desc": "Попробуйте нырнуть в лаву в своём иридиевом водолазном снаряжении."
+}

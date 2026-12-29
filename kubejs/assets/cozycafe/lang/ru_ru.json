@@ -1,0 +1,5 @@
+{
+  "block.cozycafe.cafe_menu.payment": " ● %s зачислено на банковский счёт",
+  "gui.cozycafe.menu_selector.price": "Цена в кафе: ● %s",
+  "gui.cozycafe.menu_selector.inline_price": "● %s"
+}

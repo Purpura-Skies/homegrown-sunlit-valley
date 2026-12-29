@@ -1,0 +1,10 @@
+{
+  "block.herbalbrews.lavender": "Розмарин",
+  "block.herbalbrews.lavender_tea_block": "Чай с розмарином",
+  "block.herbalbrews.dried_green_tea_leaf_block": "Блок сушёного зелёного чая",
+  "item.herbalbrews.lavender_blossom": "Цветок розмарина",
+  "herbalbrews.advancement.find_lavender": "Открытие розмарина",
+  "herbalbrews.advancement.find_tea_blossom.desc": "Ищите чайные цветы в сундуках с добычей по всему миру.",
+  "subtitles.herbalbrews.tea_kettle_boiling": "Кипит чайник",
+  "herbalbrews.advancement.find_lavender.desc": "Отыщите успокаивающий аромат розмарина среди прохлады гор."
+}

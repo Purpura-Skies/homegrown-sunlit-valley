@@ -1,0 +1,16 @@
+{
+  "item.aquaculture.iron_hook": "Крюк для крабовой ловушки",
+  "item.aquaculture.diamond_hook": "Улучшенный крюк для крабовой ловушки",
+  "item.aquaculture.redstone_hook": "Крюк «Медуза»",
+  "aquaculture.iron_hook.tooltip.desc": "50% шанс поймать Крабовая ловушка Наживка",
+  "aquaculture.diamond_hook.tooltip.desc": "25% шанс поймать Улучшенный Крабовая ловушка Наживка",
+  "aquaculture.redstone_hook.tooltip.desc": "+10% шанс поймать 1-2 Медуза",
+  "item.aquaculture.nether_star_hook": "Крюк, пропитанный нептунием",
+  "aquaculture.nether_star_hook.tooltip.desc": "4% шанс поймать Реликвия Тайники, increased удача",
+  "aquaculture.neptunium_hoe.tooltip.desc": "Tilled пахотная земля becomes Влагоудерживающий Удобрение",
+  "aquaculture.redstone_hook.tooltip.title": "Сборщик желе",
+  "aquaculture.light_hook.tooltip.title": "Светлый",
+  "aquaculture.iron_hook.tooltip.title": "Сборщик наживки",
+  "aquaculture.diamond_hook.tooltip.title": "Улучшенный сборщик наживки",
+  "aquaculture.nether_star_hook.tooltip.title": "Охотник за реликвиями"
+}

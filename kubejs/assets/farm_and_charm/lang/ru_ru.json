@@ -1,0 +1,11 @@
+{
+  "block.farm_and_charm.water_sprinkler": "УДАЛЕНО: можно переработать в алмазный разбрызгиватель.",
+  "item.farm_and_charm.fertilizer": "Питательные вещества для растений",
+  "block.farm_and_charm.onion_crop": "УДАЛЕНО! Купите семена лука на рынке!",
+  "tooltip.farm_and_charm.thankyou_2": "Когда размещённый:",
+  "tooltip.farm_and_charm.thankyou_3": "Спасибо, что играете в Farm & Charm!",
+  "advancement.farm_and_charm.place_water_sprinkler": "Полей да покропи",
+  "advancement.farm_and_charm.place_water_sprinkler.desc": "Разместите увлажнитель грядок.",
+  "tooltip.farm_and_charm.thankyou_1": "Украшение для фермы",
+  "tooltip.farm_and_charm.thankyou_4": "Даёт чувство гордости и выполненного долга."
+}

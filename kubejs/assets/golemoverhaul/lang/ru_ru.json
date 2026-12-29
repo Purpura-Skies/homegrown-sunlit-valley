@@ -1,0 +1,10 @@
+{
+  "item.golemoverhaul.reinforced_golem_spawn_egg": "Яйцо призыва: усиленный голем",
+  "entity.golemoverhaul.reinforced_golem": "Усиленный голем",
+  "key.golemoverhaul.reinforced_golem_summon": "Призвать усиленного голема",
+  "subtitles.golemoverhaul.entity.reinforced_golem.death": "Усиленный голем умирает",
+  "subtitles.golemoverhaul.entity.reinforced_golem.hit": "Удар по усиленному голему",
+  "subtitles.golemoverhaul.entity.reinforced_golem.hurt": "Усиленный голем получает урон",
+  "subtitles.golemoverhaul.entity.reinforced_golem.step": "Шаги усиленного голема",
+  "subtitles.golemoverhaul.entity.reinforced_golem.summon": "Призван усиленный голем"
+}
