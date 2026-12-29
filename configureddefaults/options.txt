@@ -130,7 +130,6 @@ key_iris.keybind.reload:key.keyboard.unknown:NONE
 key_iris.keybind.toggleShaders:key.keyboard.unknown:NONE
 key_iris.keybind.shaderPackSelection:key.keyboard.o:NONE
 key_key.togglecleanview:key.keyboard.unknown:NONE
-key_key.rpgtimeline.open_chronicle:key.keyboard.enter:NONE
 key_key.shouldersurfing.adjust_camera_left:key.keyboard.left:NONE
 key_key.shouldersurfing.adjust_camera_right:key.keyboard.right:NONE
 key_key.shouldersurfing.adjust_camera_in:key.keyboard.up:NONE

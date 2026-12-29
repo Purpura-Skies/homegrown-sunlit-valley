@@ -12838,42 +12838,6 @@
             ]
         },
         {
-            "pakku_id": "8DBxPuGBVg9syGAd",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "timeline"
-            },
-            "name": {
-                "curseforge": "Timeline"
-            },
-            "id": {
-                "curseforge": "1454051"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "rpgtimeline-forge-1.20.1-2.0.4.2.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7682/378/rpgtimeline-forge-1.20.1-2.0.4.2.jar",
-                    "id": "7682378",
-                    "parent_id": "1454051",
-                    "hashes": {
-                        "sha1": "18aa045e91380833b94571b0591d49b98c60bfc8",
-                        "md5": "b8893b6eba99520052673180ae3ae23b"
-                    },
-                    "required_dependencies": [],
-                    "size": 413638,
-                    "date_published": "2026-02-26T17:52:01.677Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "TbEKO6YuJDh5LCIC",
             "type": "MOD",
             "side": "CLIENT",

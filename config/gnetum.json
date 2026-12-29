@@ -348,12 +348,6 @@
     }
   },
   "mapModdedElementsPost": {
-    "rpgtimeline": {
-      "enabled": {
-        "value": "AUTO"
-      },
-      "pass": 3
-    },
     "watut": {
       "enabled": {
         "value": "AUTO"
