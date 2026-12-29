@@ -1,6 +1,6 @@
 {
     "name": "Homegrown Sunlit Valley",
-    "version": "4.2.2-hotfix",
+    "version": "4.2.3",
     "overrides": [
         "config",
         "defaultconfigs",

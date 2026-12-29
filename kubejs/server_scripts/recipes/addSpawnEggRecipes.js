@@ -72,7 +72,8 @@ ServerEvents.recipes((e) => {
     { egg: "species:treeper_spawn_egg", mineral: "society:giant_bandolier_belt", coin: "crown" },
     { egg: "minecraft:sulfur_cube_spawn_egg", mineral: "society:amulet_of_light", coin: "crown" },
     { egg: "minecraft:armadillo_spawn_egg", mineral: "society:green_tea_honeycomb", coin: "crown" },
-//    { egg: "dragnlivestock:peach_moobloom_spawn_egg", mineral: "pmhc2trees:peachitem", coin: "ancient_coin" }
+    { egg: 'minecraft:nautilus_spawn_egg', mineral: "society:magic_conch", coin: "sun" },
+//    { egg: "dragnlivestock:peach_moobloom_spawn_egg", mineral: "pmhc2trees:peachitem", coin: "ancient_coin" },
     { egg: "dragnlivestock:wheat_moobloom_spawn_egg", mineral: "minecraft:wheat", coin: "ancient_coin" },
     { egg: "dragnlivestock:potato_moobloom_spawn_egg", mineral: "minecraft:potato", coin: "ancient_coin" },
     { egg: "dragnlivestock:carrot_moobloom_spawn_egg", mineral: "minecraft:carrot", coin: "ancient_coin" },
