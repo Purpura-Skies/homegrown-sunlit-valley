@@ -1,8 +1,16 @@
 [
   {
+    "mob": ["minecraft:bat", "adorablehamsterpets:hamster"],
+    "mincount": {
+        "amount": 2,
+        "perchunk": true
+	},
+    "result": "deny"
+  },
+  {
     "mod": "untitledduckmod",
     "mincount": {
-        "amount": 8,
+        "amount": 2,
         "mod": "untitledduckmod",
         "perchunk": true
 	},
